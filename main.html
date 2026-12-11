@@ -1,60 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introducting: Ayunda Risu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
     />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <link rel="icon" href="assets/img/favicon.ico" />
+    <script src="https://unpkg.com/feather-icons"></script>
 
-    <title>Cover Template for Bootstrap</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
-
-    <!-- Custom styles for this template -->
-    <link href="assets/css/cover.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
-  <body class="text-center">
-    <div class="cover-container d-flex h-100 p-3 mx-auto flex-column">
-      <header class="masthead mb-auto">
-        <div class="inner">
-          <h3 class="masthead-brand">Cover</h3>
-          <nav class="nav nav-masthead justify-content-center">
-            <a class="nav-link active" href="#">Home</a>
-            <a class="nav-link" href="#">Features</a>
-            <a class="nav-link" href="#">Contact</a>
-          </nav>
-        </div>
-      </header>
+  <body>
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Ayunda<span>Risu</span></a>
 
-      <main role="main" class="inner cover">
-        <h1 class="cover-heading">Your protected content.</h1>
-        <p class="lead">
-          Cover is a one-page template for building simple and beautiful home
-          pages. Download, edit the text, and add your own fullscreen background
-          photo to make it your own.
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Risu</a>
+        <a href="#lagu">Lagu Original</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Let's Meet Our <span>IDOL</span></h1>
+        <p>
+          "Sya la la la~" Suara indah bergema dari hutan yang dipenuhi dengan
+          keajaiban. Daun berjatuhan mengikuti irama melodi dan hewan-hewan
+          dengan tenang mendengarkannya. Ayo kita langsung cari tau sumbernya!
         </p>
-        <p class="lead">
-          <a href="#" class="btn btn-lg btn-secondary">Learn more!</a>
-        </p>
+        <a href="#" class="cta">Yuk Intip</a>
       </main>
+    </section>
 
-      <footer class="mastfoot mt-auto">
-        <div class="inner">
+    <section class="about" id="about">
+      <h2>Tentang <span>Risu</span></h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="img\Ayunda-Risu_pr-img_01.webp" alt="Tentang Risu" />
+        </div>
+        <div class="content">
+          <h3>Siapa sih Risu?</h3>
+          <p>“Hewwrroo, everyone~!” “Purupuru ganbari Risu~!”</p>
           <p>
-            Cover template for
-            <a href="https://getbootstrap.com/">Bootstrap</a>, by
-            <a href="https://twitter.com/mdo">@mdo</a>.
+            Ayunda Risu merupakan gadis tupai dari hutan ajaib yang imut dan
+            lucu. Risu selalu membawa suasana yang gembira riang serta hangat.
+            Walaupun jahil, Risu sebenernya memiliki sisi yang lembut layaknya
+            kakak perempuan.
+          </p>
+          <p>
+            Tupai ini dianugerahi suara yang sangat indah yang digunakannya
+            untuk menghibur kalian. Suara Risu sangat beragam dan dapat ia
+            gunakan dengan harmonis di tiap nyanyiannya.
+          </p>
+          <p>
+            Dengan tingkah asiknya, Risu selalu mengajak kita untuk menjalani
+            hidup dengan penuh syukur dan tawa. Melalui karya-karyanya, Risu
+            mengekspresikan perasaanya yang sangat relatable dengan kehidupan
+            sehari-hari manusia. Mari kita cari tahu lebih lanjut!
           </p>
         </div>
-      </footer>
-    </div>
+      </div>
+    </section>
+    <section id="lagu" class="lagu">
+      <h2>Lagu <span>Original</span></h2>
+      <p>
+        Suara ajaibnya Risu bisa kamu nikmatin langsung dari beberapa karya
+        originalnya loh!
+      </p>
+      <div class="row">
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=IGviVpVE1fA">
+            <img src="img\AliceU.jpg" alt="Alice&U" class="song-card-img" />
+          </a>
+          <h3 class="song-title">Alice&U</h3>
+          <p class="song-date">16 January 2022</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=N9M5jX9z5cQ">
+            <img
+              src="img\panpan.jpg"
+              alt="Harapanpanpan"
+              class="song-card-img"
+            />
+          </a>
+          <h3 class="song-title">Harapan PanPanPan</h3>
+          <p class="song-date">10 July 2022</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=lvDNdCBcKJE">
+            <img src="img\am.jpg" alt="1:15" class="song-card-img" />
+          </a>
+          <h3 class="song-title">1:15</h3>
+          <p class="song-date">13 April 2023</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=1vq_KqayoQY">
+            <img src="img\singot.jpg" alt="Sing Out" class="song-card-img" />
+          </a>
+          <h3 class="song-title">Sing Out</h3>
+          <p class="song-date">31 October 2023</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=6ulGdHRkzGs">
+            <img src="img\metro.jpg" alt="Metropolis" class="song-card-img" />
+          </a>
+          <h3 class="song-title">Metropolis</h3>
+          <p class="song-date">16 January 2025</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=QIIbdZOBfyM">
+            <img src="img\miror.jpg" alt="MIR//or" class="song-card-img" />
+          </a>
+          <h3 class="song-title">MIR//or</h3>
+          <p class="song-date">22 November 2025</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=qq-ezT0ibIg">
+            <img src="img\star.jpg" alt="Hoshi ga Kuru" class="song-card-img" />
+          </a>
+          <h3 class="song-title">Hoshi ga Kuru</h3>
+          <p class="song-date">16 January 2026</p>
+        </div>
+        <div class="song-card">
+          <a href="https://www.youtube.com/watch?v=ZngEAESMgyI">
+            <img src="img\sore.jpg" alt="S.O.Re" class="song-card-img" />
+          </a>
+          <h3 class="song-title">S.O.Re: Song of Reality</h3>
+          <p class="song-date">22 October 2026</p>
+        </div>
+      </div>
+    </section>
 
+    <section id="kontak" class="kontak">
+      <h2>Sudah Kenalan <span>nih!</span></h2>
+      <p>
+        Selanjutnya, jangan lupa untuk mampir ke kanal Youtube-nya dan dengerin
+        Risu ngoceh. Kami akan menyambut kalian dengan hangat, kok! Ditunggu
+        yaa~ <br /><br /><strong>Ganbari Risuuu!!!</strong>
+      </p>
+    </section>
+
+    <footer>
+      <div class="social">
+        <a href="https://www.youtube.com/@ayundarisu"
+          ><i data-feather="youtube"></i
+        ></a>
+        <a href="https://x.com/ayunda_risu"><i data-feather="twitter"></i></a>
+        <a href="https://www.instagram.com/ayunda_risu/"
+          ><i data-feather="instagram"></i
+        ></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Risu</a>
+        <a href="#lagu">Lagu Original</a>
+      </div>
+
+      <div class="credit">
+        <p>COVER<a href="COVER"> &copy; 2026</a></p>
+      </div>
+    </footer>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="js/script.js"></script>
     <!-- Bootstrap core JavaScript
     ================================================== -->
     <!-- Placed at the end of the document so the pages load faster -->
