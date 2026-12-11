@@ -1,0 +1,319 @@
+:root {
+  --primary: #502e21;
+  --bg: #ecdfd1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg);
+  color: #f9ebde;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3%;
+  background-color: #eb949ac4;
+  border-bottom: 1px solid var(--primary);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5000;
+}
+
+.navbar .navbar-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fbede0;
+}
+
+.navbar .navbar-logo span {
+  color: #d55860;
+}
+
+.navbar .navbar-nav a {
+  color: #fbede0;
+  display: inline-block;
+  font-size: 1.4rem;
+  margin: 0 1rem;
+}
+
+.navbar .navbar-nav a:hover {
+  color: var(--primary);
+}
+
+.navbar .navbar-extra a {
+  color: #fbede0;
+  margin: 0 0.5rem;
+}
+
+.navbar .navbar-extra a:hover {
+  color: var(--primary);
+}
+
+#hamburger-menu {
+  display: none;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("../img/AliceU.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, var(--bg) 5%, #e27a8184 15%);
+}
+
+.hero .content {
+  padding: 1.4rem 7%;
+  max-width: 60rem;
+  z-index: 400;
+}
+
+.hero .content h1 {
+  font-size: 5rem;
+  color: #fbede0;
+  text-shadow: 1px 1px #592609;
+  line-height: 1.2;
+}
+
+.hero .content h1 span {
+  color: #eb949a;
+}
+
+.hero .content p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  line-height: 1.4;
+  font-weight: 200;
+  color: #502e21;
+  mix-blend-mode: difference;
+}
+
+.hero .content .cta {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  color: #fbede0;
+  background-color: #eb949a;
+  border-radius: 0.5rem;
+  box-shadow: 0.5px 0.5px #592609;
+}
+
+.about,
+.lagu,
+.kontak {
+  padding: 8rem 7% 1.4rem;
+}
+
+.about h2,
+.lagu h2,
+.kontak h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
+  color: #502e21;
+}
+
+.about h2 span,
+.lagu h2 span,
+.kontak h2 span {
+  color: #b75a60;
+}
+
+.about .row {
+  display: flex;
+}
+
+.about .row .about-img {
+  flex: 1 1 30rem;
+}
+
+.about .row .about-img img {
+  width: 100%;
+}
+
+.about .row .content {
+  flex: 1 1 35rem;
+  padding: 0 1rem;
+}
+
+.about .row .content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #502e21;
+}
+
+.about .row p {
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+  font-weight: 200;
+  line-height: 1.6;
+  color: #502e21;
+  text-align: justify;
+}
+
+.lagu h2,
+.kontak h2 {
+  margin-bottom: 1rem;
+}
+
+.lagu p,
+.kontak p {
+  text-align: center;
+  max-width: 50rem;
+  margin: auto;
+  font-weight: 200;
+  line-height: 1.6;
+  color: #502e21;
+  font-size: 1.4rem;
+}
+
+.lagu .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.lagu .row .song-card {
+  text-align: center;
+  padding-bottom: 4rem;
+  flex: 1 1 20rem;
+}
+
+.lagu .row .song-card img {
+  width: 90%;
+  border-radius: 10%;
+}
+
+.lagu .row .song-card .song-title {
+  margin: 1.5rem auto 0.5rem;
+  color: #502e21;
+  font-size: 1.4rem;
+}
+
+.kontak .row {
+  display: flex;
+  margin-top: 2rem;
+  background-color: #eb949a;
+  flex-wrap: wrap;
+}
+
+footer {
+  background-color: #eb949a;
+  text-align: center;
+  padding: 1rem 0.3rem;
+  margin-top: 3rem;
+}
+
+footer .social {
+  padding: 1rem 0;
+}
+
+footer .social a {
+  color: #fbede0;
+  margin: 1rem;
+}
+
+footer .social a:hover,
+footer .links a:hover {
+  color: var(--primary);
+}
+
+footer .links {
+  margin-bottom: 1.4rem;
+}
+
+footer .links a {
+  color: #fbede0;
+  padding: 0.7rem 1rem;
+}
+
+footer .credit {
+  font-size: 0.8rem;
+}
+
+footer .credit a {
+  color: #502e21;
+}
+
+@media (max-width: 1366px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  #hamburger-menu {
+    display: inline-block;
+  }
+
+  .navbar .navbar-nav {
+    border-top: 1px solid var(--primary);
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: #fbede0;
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+
+  .navbar .navbar-nav a {
+    color: var(--primary);
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+
+  .about .row {
+    flex-wrap: wrap;
+  }
+
+  .about .row h3 {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 450px) {
+  html {
+    font-size: 55%;
+  }
+}
